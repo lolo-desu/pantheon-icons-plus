@@ -1,0 +1,13 @@
+# Generated GTK icon cache (rebuilt automatically by install.sh)
+icon-theme.cache
+
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
