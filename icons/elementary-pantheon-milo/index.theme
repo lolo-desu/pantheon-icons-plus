@@ -86,9 +86,7 @@ MaxSize=512
 [status/24]
 Size=24
 Context=Status
-Type=Scalable
-MinSize=8
-MaxSize=31
+Type=Fixed
 
 [status/symbolic]
 Size=16
