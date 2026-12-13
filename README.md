@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Migrated to [pantheon-plus](https://github.com/lolo-desu/pantheon-plus):** The `elementary-pantheon-milo` SVG icon pack (`theme/icons/`) and native Fcitx5 light/dark themes (`input/fcitx5-themes/`) are now consolidated and actively maintained in **[lolo-desu/pantheon-plus](https://github.com/lolo-desu/pantheon-plus)** with full **Arch Linux & Debian** support.
+>
+> **项目已整合迁移至 [pantheon-plus](https://github.com/lolo-desu/pantheon-plus)**：本仓库的 `elementary-pantheon-milo` 半拟物图标包（`theme/icons/`）与 Fcitx5 亮/暗主题（`input/fcitx5-themes/`）现已统一整合至 **[lolo-desu/pantheon-plus](https://github.com/lolo-desu/pantheon-plus)**（支持 Arch 与 Debian）。本仓库文件保持原样供历史参考。
+
 # Pantheon Icons Plus
 
 为 **elementary OS 8 / Pantheon 8**（及 Arch / CachyOS + Pantheon 桌面环境）打造的半拟物矢量图标扩展包（25 款常用应用）与原生风格 **Fcitx5 亮/暗双色主题**。
